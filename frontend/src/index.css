@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@import './styles/design-system.css'; /* Moved to the top */
+
+/* ============================================================================
+   DESIGN TOKENS - Tailwind v4 Theme Configuration
+   ============================================================================ */
+
+@theme {
+  --color-whisper: #F0EEFF;
+  --color-periwinkle: #C4B8F8;
+  --color-violet: #7E6EDC;
+  --color-iris: #4B3BA8;
+  --color-midnight: #1E1A2E;
+  --color-white: #FFFFFF;
+  
+  --font-family-display: 'Nunito', sans-serif;
+  --font-family-body: 'DM Sans', sans-serif;
+  --font-family-mono: 'DM Mono', monospace;
+}
+
+
+
+/* Webkit browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db; /* gray-300 */
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af; /* gray-400 */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none !important;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+}
+
+/* ============================================================================ */

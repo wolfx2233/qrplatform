@@ -1,0 +1,33 @@
+/* App-level styles */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--whisper);
+}
+
+/* Smooth transitions */
+.page-transition {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+button{
+  border-radius: var(--radius-sm);
+  background-color: var(--color-violet);
+  transition: all .2s ease-in-out;
+}
+
+button:hover{
+  background-color: var(--color-violet-700);
+}
